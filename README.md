@@ -32,7 +32,12 @@ Retrospective #32 scorecard: predictions/qualifying/theoretical_best_r03_r18.jso
 
 ### Next: R21 · Las Vegas Grand Prix (2026-11-22)
 
-Waiting for FP/SQ data.
+| Model | Predicted top-10 |
+| --- | --- |
+| Historical best — #31 slot ensemble | Antonelli · Russell · Leclerc · Hamilton · Hadjar · Norris · Verstappen · Piastri · Lindblad · Lawson |
+| Last-round best — #27 (plackett_luce) | Russell · Antonelli · Leclerc · Hamilton · Norris · Verstappen · Hadjar · Piastri · Camara · Lawson |
+
+Forward archived: 2026-11-20T12:46:25+00:00.
 
 ## Race
 
