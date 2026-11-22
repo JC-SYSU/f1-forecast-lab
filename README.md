@@ -42,10 +42,15 @@ Evaluation: final (official labels).
 
 | Model | Predicted top-10 | C0 |
 | --- | --- | ---: |
-| No forward archived before the session | — | — (missing forward) |
+| Last-round best — optimized (606117e) | Verstappen · Russell · Norris · Antonelli · Hadjar · Hamilton · Piastri · Leclerc · Lawson · Lindblad | 0.4779 |
+| This-round best (hindsight) — grid-order baseline | Verstappen · Russell · Norris · Hadjar · Lindblad · Antonelli · Lawson · Gasly · Colapinto · Leclerc | 0.4969 |
 | Actual | Verstappen · Norris · Piastri · Antonelli · Gasly · Colapinto · Hamilton · Sainz · Russell · Leclerc | — |
 
+Forward archived: 2026-11-22.
 Rows: the previous round's best model and this round's hindsight best. Every race model's C0 (optimized, grid-order, race_theoretical_best) stays archived in the data mirror.
+Race posture: retrospective replay (computed after the race; no forward was archived before the start).
+
+![R21 race, predicted vs actual](assets/charts/r21-race.svg)
 
 ### Next: R22 · Qatar Grand Prix (2026-11-29)
 
