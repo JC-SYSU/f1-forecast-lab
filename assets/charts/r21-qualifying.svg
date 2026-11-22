@@ -164,7 +164,7 @@
 <polygon points="614.5,811.0 604.5,806.8 604.5,815.2" fill="#d97706"/>
 <circle cx="559.0" cy="811.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #27 (plackett_luce): predicted P9</title></circle>
 <circle cx="658.0" cy="811.0" r="4.6" fill="#d40000"><title>Last-round best — #27 (plackett_luce): actual outside top 10</title></circle>
-<text x="10" y="868" font-size="10" fill="#5f6368">C0 — #31 slot ensemble: 0.5343 · #27 (plackett_luce): 0.4164 · #15 (borda_constructor_x2): 0.5721.</text>
-<text x="10" y="882" font-size="10" fill="#5f6368">Caliber: preliminary (raw actuals; official labels pending).</text>
+<text x="10" y="868" font-size="10" fill="#5f6368">C0 — #31 slot ensemble: 0.4034 · #27 (plackett_luce): 0.2613 · #15 (borda_constructor_x2): 0.4364.</text>
+<text x="10" y="882" font-size="10" fill="#5f6368">Caliber: final (official labels).</text>
 <text x="10" y="896" font-size="10" fill="#5f6368">Hollow = predicted, solid = actual, arrow points from prediction to result (left = better than predicted), red = outside the top ten.</text>
 </svg>
