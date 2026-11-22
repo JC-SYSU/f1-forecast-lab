@@ -15,13 +15,13 @@ It is not a "we predict accurately" showcase. It cares more about three question
 
 ### Latest: R21 · Las Vegas Grand Prix (2026-11-22)
 
-Evaluation: preliminary (raw actuals; official labels pending).
+Evaluation: final (official labels).
 
 | Model | Predicted top-10 | C0 |
 | --- | --- | ---: |
-| Historical best — #31 slot ensemble | Antonelli · Russell · Leclerc · Hamilton · Hadjar · Norris · Verstappen · Piastri · Lindblad · Lawson | 0.5343 |
-| Last-round best — #27 (plackett_luce) | Russell · Antonelli · Leclerc · Hamilton · Norris · Verstappen · Hadjar · Piastri · Camara · Lawson | 0.4164 |
-| This-round best (hindsight) — #15 (borda_constructor_x2) | Antonelli · Russell · Leclerc · Norris · Hamilton · Hadjar · Verstappen · Lawson · Piastri · Lindblad | 0.5721 |
+| Historical best — #31 slot ensemble | Antonelli · Russell · Leclerc · Hamilton · Hadjar · Norris · Verstappen · Piastri · Lindblad · Lawson | 0.4034 |
+| Last-round best — #27 (plackett_luce) | Russell · Antonelli · Leclerc · Hamilton · Norris · Verstappen · Hadjar · Piastri · Camara · Lawson | 0.2613 |
+| This-round best (hindsight) — #15 (borda_constructor_x2) | Antonelli · Russell · Leclerc · Norris · Hamilton · Hadjar · Verstappen · Lawson · Piastri · Lindblad | 0.4364 |
 | Actual | Antonelli · Verstappen · Russell · Norris · Hadjar · Lindblad · Piastri · Lawson · Gasly · Colapinto | — |
 
 Forward archived: 2026-11-20T12:46:25+00:00.
@@ -36,22 +36,18 @@ Waiting for FP/SQ data.
 
 ## Race
 
-### Latest: R20 · Brazilian Grand Prix (2026-11-08)
+### Latest: R21 · Las Vegas Grand Prix (2026-11-22)
 
 Evaluation: final (official labels).
 
 | Model | Predicted top-10 | C0 |
 | --- | --- | ---: |
-| Last-round best — optimized (606117e) | Hamilton · Verstappen · Antonelli · Norris · Leclerc · Lawson · Hadjar · Russell · Hulkenberg · Piastri | 0.5061 |
-| This-round best (hindsight) — optimized (606117e) | Hamilton · Verstappen · Antonelli · Norris · Leclerc · Lawson · Hadjar · Russell · Hulkenberg · Piastri | 0.5061 |
-| Actual | Norris · Verstappen · Hadjar · Russell · Antonelli · Piastri · Lawson · Leclerc · Hamilton · Hulkenberg | — |
+| No forward archived before the session | — | — (missing forward) |
+| Actual | Verstappen · Norris · Piastri · Antonelli · Gasly · Colapinto · Hamilton · Sainz · Russell · Leclerc | — |
 
-Forward archived: 2026-11-08T10:12:59+00:00.
 Rows: the previous round's best model and this round's hindsight best. Every race model's C0 (optimized, grid-order, race_theoretical_best) stays archived in the data mirror.
 
-![R20 race, predicted vs actual](assets/charts/r20-race.svg)
-
-### Next: R21 · Las Vegas Grand Prix (2026-11-22)
+### Next: R22 · Qatar Grand Prix (2026-11-29)
 
 Waiting for the starting grid.
 
