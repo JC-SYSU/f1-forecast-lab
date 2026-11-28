@@ -32,7 +32,12 @@ Retrospective #32 scorecard: predictions/qualifying/theoretical_best_r03_r18.jso
 
 ### Next: R22 · Qatar Grand Prix (2026-11-29)
 
-Waiting for FP/SQ data.
+| Model | Predicted top-10 |
+| --- | --- |
+| Historical best — #31 slot ensemble | Antonelli · Russell · Leclerc · Hamilton · Norris · Hadjar · Verstappen · Piastri · Lindblad · Lawson |
+| Last-round best — #15 (borda_constructor_x2) | Antonelli · Russell · Verstappen · Norris · Leclerc · Hadjar · Hamilton · Lawson · Piastri · Lindblad |
+
+Forward archived: 2026-11-28T01:27:48+00:00.
 
 ## Race
 
