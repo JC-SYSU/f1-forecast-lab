@@ -36,29 +36,24 @@ Waiting for FP/SQ data.
 
 ## Race
 
-### Latest: R21 · Las Vegas Grand Prix (2026-11-22)
+### Latest: R22 · Qatar Grand Prix (2026-11-29)
 
-Evaluation: final (official labels).
+Evaluation: preliminary (raw actuals; official labels pending).
 
 | Model | Predicted top-10 | C0 |
 | --- | --- | ---: |
-| Last-round best — optimized (606117e) | Verstappen · Russell · Norris · Antonelli · Hadjar · Hamilton · Piastri · Leclerc · Lawson · Lindblad | 0.4779 |
-| This-round best (hindsight) — grid-order baseline | Verstappen · Russell · Norris · Hadjar · Lindblad · Antonelli · Lawson · Gasly · Colapinto · Leclerc | 0.4969 |
-| Actual | Verstappen · Norris · Piastri · Antonelli · Gasly · Colapinto · Hamilton · Sainz · Russell · Leclerc | — |
-
-Forward archived: 2026-11-22.
-Rows: the previous round's best model and this round's hindsight best. Every race model's C0 (optimized, grid-order, race_theoretical_best) stays archived in the data mirror.
-Race posture: retrospective replay (computed after the race; no forward was archived before the start).
-
-![R21 race, predicted vs actual](assets/charts/r21-race.svg)
-
-### Next: R22 · Qatar Grand Prix (2026-11-29)
-
-| Model | Predicted top-10 |
-| --- | --- |
-| Last-round best — grid-order baseline | Russell · Antonelli · Norris · Piastri · Hadjar · Verstappen · Leclerc · Lindblad · Hamilton · Lawson |
+| Last-round best — grid-order baseline | Russell · Antonelli · Norris · Piastri · Hadjar · Verstappen · Leclerc · Lindblad · Hamilton · Lawson | 0.5211 |
+| This-round best (hindsight) — optimized (606117e) | Antonelli · Russell · Norris · Hadjar · Verstappen · Piastri · Leclerc · Hamilton · Lawson · Lindblad | 0.6506 |
+| Actual | Antonelli · Russell · Piastri · Verstappen · Norris · Hamilton · Leclerc · Hadjar · Lawson · Bortoleto | — |
 
 Forward archived: 2026-11-29T01:05:10+00:00.
+Rows: the previous round's best model and this round's hindsight best. Every race model's C0 (optimized, grid-order, race_theoretical_best) stays archived in the data mirror.
+
+![R22 race, predicted vs actual](assets/charts/r22-race.svg)
+
+### Next: R23 · Abu Dhabi Grand Prix (2026-12-06)
+
+Waiting for the starting grid.
 
 _Auto-updated from the private data mirror. Prospective = archived before the session; retrospective replay = computed after the race._
 <!-- LATEST:END -->
