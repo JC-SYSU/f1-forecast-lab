@@ -13,31 +13,26 @@ It is not a "we predict accurately" showcase. It cares more about three question
 <!-- LATEST:BEGIN -->
 ## Qualifying
 
-### Latest: R21 · Las Vegas Grand Prix (2026-11-22)
+### Latest: R22 · Qatar Grand Prix (2026-11-29)
 
 Evaluation: final (official labels).
 
 | Model | Predicted top-10 | C0 |
 | --- | --- | ---: |
-| Historical best — #31 slot ensemble | Antonelli · Russell · Leclerc · Hamilton · Hadjar · Norris · Verstappen · Piastri · Lindblad · Lawson | 0.4034 |
-| Last-round best — #27 (plackett_luce) | Russell · Antonelli · Leclerc · Hamilton · Norris · Verstappen · Hadjar · Piastri · Camara · Lawson | 0.2613 |
-| This-round best (hindsight) — #15 (borda_constructor_x2) | Antonelli · Russell · Leclerc · Norris · Hamilton · Hadjar · Verstappen · Lawson · Piastri · Lindblad | 0.4364 |
-| Actual | Antonelli · Verstappen · Russell · Norris · Hadjar · Lindblad · Piastri · Lawson · Gasly · Colapinto | — |
+| Historical best — #31 slot ensemble | Antonelli · Russell · Leclerc · Hamilton · Norris · Hadjar · Verstappen · Piastri · Lindblad · Lawson | 0.4545 |
+| Last-round best — #15 (borda_constructor_x2) | Antonelli · Russell · Verstappen · Norris · Leclerc · Hadjar · Hamilton · Lawson · Piastri · Lindblad | 0.4314 |
+| This-round best (hindsight) — #4 (form_w3) | Russell · Antonelli · Norris · Leclerc · Hadjar · Lawson · Verstappen · Hamilton · Lindblad · Hulkenberg | 0.5976 |
+| Actual | Russell · Antonelli · Norris · Piastri · Hadjar · Verstappen · Leclerc · Lindblad · Hamilton · Lawson | — |
 
-Forward archived: 2026-11-20T12:46:25+00:00.
+Forward archived: 2026-11-28T01:27:48+00:00.
 Rows: historical best #31, the previous round's best model and this round's hindsight best. All 31 historical candidates and the #32 theoretical-best baseline stay archived in the data mirror.
 Retrospective #32 scorecard: predictions/qualifying/theoretical_best_r03_r18.json.
 
-![R21 qualifying, predicted vs actual](assets/charts/r21-qualifying.svg)
+![R22 qualifying, predicted vs actual](assets/charts/r22-qualifying.svg)
 
-### Next: R22 · Qatar Grand Prix (2026-11-29)
+### Next: R23 · Abu Dhabi Grand Prix (2026-12-06)
 
-| Model | Predicted top-10 |
-| --- | --- |
-| Historical best — #31 slot ensemble | Antonelli · Russell · Leclerc · Hamilton · Norris · Hadjar · Verstappen · Piastri · Lindblad · Lawson |
-| Last-round best — #15 (borda_constructor_x2) | Antonelli · Russell · Verstappen · Norris · Leclerc · Hadjar · Hamilton · Lawson · Piastri · Lindblad |
-
-Forward archived: 2026-11-28T01:27:48+00:00.
+Waiting for FP/SQ data.
 
 ## Race
 
@@ -59,7 +54,11 @@ Race posture: retrospective replay (computed after the race; no forward was arch
 
 ### Next: R22 · Qatar Grand Prix (2026-11-29)
 
-Waiting for the starting grid.
+| Model | Predicted top-10 |
+| --- | --- |
+| Last-round best — grid-order baseline | Russell · Antonelli · Norris · Piastri · Hadjar · Verstappen · Leclerc · Lindblad · Hamilton · Lawson |
+
+Forward archived: 2026-11-29T01:05:10+00:00.
 
 _Auto-updated from the private data mirror. Prospective = archived before the session; retrospective replay = computed after the race._
 <!-- LATEST:END -->
