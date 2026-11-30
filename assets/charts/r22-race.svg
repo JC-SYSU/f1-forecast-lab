@@ -119,6 +119,6 @@
 <circle cx="605.0" cy="481.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>This-round best (hindsight) — optimized (606117e): predicted P10</title></circle>
 <circle cx="658.0" cy="481.0" r="4.6" fill="#d40000"><title>This-round best (hindsight) — optimized (606117e): actual outside top 10</title></circle>
 <text x="10" y="522" font-size="10" fill="#5f6368">C0 — grid-order baseline: 0.5211 · optimized (606117e): 0.6506.</text>
-<text x="10" y="536" font-size="10" fill="#5f6368">Caliber: preliminary (raw actuals; official labels pending).</text>
+<text x="10" y="536" font-size="10" fill="#5f6368">Caliber: final (official labels).</text>
 <text x="10" y="550" font-size="10" fill="#5f6368">Hollow = predicted, solid = actual, arrow points from prediction to result (left = better than predicted), red = outside the top ten.</text>
 </svg>
