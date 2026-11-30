@@ -38,7 +38,7 @@ Waiting for FP/SQ data.
 
 ### Latest: R22 · Qatar Grand Prix (2026-11-29)
 
-Evaluation: preliminary (raw actuals; official labels pending).
+Evaluation: final (official labels).
 
 | Model | Predicted top-10 | C0 |
 | --- | --- | ---: |
