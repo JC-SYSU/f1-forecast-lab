@@ -32,7 +32,12 @@ Retrospective #32 scorecard: predictions/qualifying/theoretical_best_r03_r18.jso
 
 ### Next: R23 · Abu Dhabi Grand Prix (2026-12-06)
 
-Waiting for FP/SQ data.
+| Model | Predicted top-10 |
+| --- | --- |
+| Historical best — #31 slot ensemble | Antonelli · Russell · Norris · Leclerc · Hadjar · Hamilton · Piastri · Verstappen · Lawson · Lindblad |
+| Last-round best — #4 (form_w3) | Antonelli · Russell · Norris · Hadjar · Leclerc · Piastri · Lawson · Verstappen · Lindblad · Bearman |
+
+Forward archived: 2026-12-04T20:41:52+00:00.
 
 ## Race
 
