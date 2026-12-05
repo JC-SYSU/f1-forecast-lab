@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="734" height="796" viewBox="0 0 734 796" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="734" height="796" fill="#ffffff"/>
+<text x="10" y="26" font-size="15" font-weight="700" fill="#1c1c1e">R23 qualifying — predicted vs actual top-10</text>
+<circle cx="16" cy="46" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"/>
+<text x="26" y="50" font-size="11" fill="#5f6368">Historical best — #31 slot ensemble</text>
+<circle cx="16" cy="64" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+<text x="26" y="68" font-size="11" fill="#5f6368">Last-round best — #4 (form_w3)</text>
+<circle cx="16" cy="82" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="26" y="86" font-size="11" fill="#5f6368">This-round best (hindsight) — #28 (lambdamart_n100)</text>
+<circle cx="16" cy="100" r="4.6" fill="#1c1c1e"/>
+<text x="26" y="104" font-size="11" fill="#5f6368">actual</text>
+<circle cx="86" cy="100" r="4.6" fill="#d40000"/>
+<text x="96" y="104" font-size="11" fill="#5f6368">outside top 10</text>
+<line x1="191.0" y1="122.0" x2="191.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="191.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P1</text>
+<line x1="237.0" y1="122.0" x2="237.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="237.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P2</text>
+<line x1="283.0" y1="122.0" x2="283.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="283.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P3</text>
+<line x1="329.0" y1="122.0" x2="329.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="329.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P4</text>
+<line x1="375.0" y1="122.0" x2="375.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="375.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P5</text>
+<line x1="421.0" y1="122.0" x2="421.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="421.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P6</text>
+<line x1="467.0" y1="122.0" x2="467.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="467.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P7</text>
+<line x1="513.0" y1="122.0" x2="513.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="513.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P8</text>
+<line x1="559.0" y1="122.0" x2="559.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="559.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P9</text>
+<line x1="605.0" y1="122.0" x2="605.0" y2="756.0" stroke="#e4e4e7" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="605.0" y="116.0" font-size="10" fill="#5f6368" text-anchor="middle">P10</text>
+<text x="658.0" y="116.0" font-size="10" fill="#d40000" text-anchor="middle">out</text>
+<text x="10" y="167.0" font-size="12" fill="#1c1c1e">Hadjar</text>
+<line x1="375.0" y1="151.0" x2="191.0" y2="151.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="277.0,151.0 287.0,146.8 287.0,155.2" fill="#1f5fa8"/>
+<circle cx="375.0" cy="151.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P5</title></circle>
+<circle cx="191.0" cy="151.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P1</title></circle>
+<line x1="329.0" y1="163.0" x2="191.0" y2="163.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="254.0,163.0 264.0,158.8 264.0,167.2" fill="#d97706"/>
+<circle cx="329.0" cy="163.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P4</title></circle>
+<circle cx="191.0" cy="163.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P1</title></circle>
+<line x1="467.0" y1="175.0" x2="191.0" y2="175.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<polygon points="323.0,175.0 333.0,170.8 333.0,179.2" fill="#2e7d32"/>
+<circle cx="467.0" cy="175.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P7</title></circle>
+<circle cx="191.0" cy="175.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P1</title></circle>
+<text x="10" y="221.0" font-size="12" fill="#1c1c1e">Antonelli</text>
+<line x1="191.0" y1="205.0" x2="237.0" y2="205.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="220.0,205.0 210.0,200.8 210.0,209.2" fill="#1f5fa8"/>
+<circle cx="191.0" cy="205.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P1</title></circle>
+<circle cx="237.0" cy="205.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P2</title></circle>
+<line x1="191.0" y1="217.0" x2="237.0" y2="217.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="220.0,217.0 210.0,212.8 210.0,221.2" fill="#d97706"/>
+<circle cx="191.0" cy="217.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P1</title></circle>
+<circle cx="237.0" cy="217.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P2</title></circle>
+<line x1="191.0" y1="229.0" x2="237.0" y2="229.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<polygon points="220.0,229.0 210.0,224.8 210.0,233.2" fill="#2e7d32"/>
+<circle cx="191.0" cy="229.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P1</title></circle>
+<circle cx="237.0" cy="229.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P2</title></circle>
+<text x="10" y="275.0" font-size="12" fill="#1c1c1e">Russell</text>
+<line x1="237.0" y1="259.0" x2="283.0" y2="259.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="266.0,259.0 256.0,254.8 256.0,263.2" fill="#1f5fa8"/>
+<circle cx="237.0" cy="259.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P2</title></circle>
+<circle cx="283.0" cy="259.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P3</title></circle>
+<line x1="237.0" y1="271.0" x2="283.0" y2="271.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="266.0,271.0 256.0,266.8 256.0,275.2" fill="#d97706"/>
+<circle cx="237.0" cy="271.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P2</title></circle>
+<circle cx="283.0" cy="271.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P3</title></circle>
+<line x1="283.0" y1="283.0" x2="283.0" y2="283.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<circle cx="283.0" cy="283.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P3</title></circle>
+<circle cx="283.0" cy="283.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P3</title></circle>
+<text x="10" y="329.0" font-size="12" fill="#1c1c1e">Verstappen</text>
+<line x1="513.0" y1="313.0" x2="329.0" y2="313.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="415.0,313.0 425.0,308.8 425.0,317.2" fill="#1f5fa8"/>
+<circle cx="513.0" cy="313.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P8</title></circle>
+<circle cx="329.0" cy="313.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P4</title></circle>
+<line x1="513.0" y1="325.0" x2="329.0" y2="325.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="415.0,325.0 425.0,320.8 425.0,329.2" fill="#d97706"/>
+<circle cx="513.0" cy="325.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P8</title></circle>
+<circle cx="329.0" cy="325.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P4</title></circle>
+<line x1="375.0" y1="337.0" x2="329.0" y2="337.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<polygon points="346.0,337.0 356.0,332.8 356.0,341.2" fill="#2e7d32"/>
+<circle cx="375.0" cy="337.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P5</title></circle>
+<circle cx="329.0" cy="337.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P4</title></circle>
+<text x="10" y="383.0" font-size="12" fill="#1c1c1e">Piastri</text>
+<line x1="467.0" y1="367.0" x2="375.0" y2="367.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="415.0,367.0 425.0,362.8 425.0,371.2" fill="#1f5fa8"/>
+<circle cx="467.0" cy="367.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P7</title></circle>
+<circle cx="375.0" cy="367.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P5</title></circle>
+<line x1="421.0" y1="379.0" x2="375.0" y2="379.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="392.0,379.0 402.0,374.8 402.0,383.2" fill="#d97706"/>
+<circle cx="421.0" cy="379.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P6</title></circle>
+<circle cx="375.0" cy="379.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P5</title></circle>
+<line x1="237.0" y1="391.0" x2="375.0" y2="391.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<polygon points="312.0,391.0 302.0,386.8 302.0,395.2" fill="#2e7d32"/>
+<circle cx="237.0" cy="391.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P2</title></circle>
+<circle cx="375.0" cy="391.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P5</title></circle>
+<text x="10" y="437.0" font-size="12" fill="#1c1c1e">Hamilton</text>
+<line x1="421.0" y1="421.0" x2="421.0" y2="421.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<circle cx="421.0" cy="421.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P6</title></circle>
+<circle cx="421.0" cy="421.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P6</title></circle>
+<line x1="421.0" y1="445.0" x2="421.0" y2="445.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<circle cx="421.0" cy="445.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P6</title></circle>
+<circle cx="421.0" cy="445.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P6</title></circle>
+<text x="10" y="491.0" font-size="12" fill="#1c1c1e">Norris</text>
+<line x1="283.0" y1="475.0" x2="467.0" y2="475.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="381.0,475.0 371.0,470.8 371.0,479.2" fill="#1f5fa8"/>
+<circle cx="283.0" cy="475.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P3</title></circle>
+<circle cx="467.0" cy="475.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P7</title></circle>
+<line x1="283.0" y1="487.0" x2="467.0" y2="487.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="381.0,487.0 371.0,482.8 371.0,491.2" fill="#d97706"/>
+<circle cx="283.0" cy="487.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P3</title></circle>
+<circle cx="467.0" cy="487.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P7</title></circle>
+<line x1="329.0" y1="499.0" x2="467.0" y2="499.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<polygon points="404.0,499.0 394.0,494.8 394.0,503.2" fill="#2e7d32"/>
+<circle cx="329.0" cy="499.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P4</title></circle>
+<circle cx="467.0" cy="499.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P7</title></circle>
+<text x="10" y="545.0" font-size="12" fill="#1c1c1e">Leclerc</text>
+<line x1="329.0" y1="529.0" x2="513.0" y2="529.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="427.0,529.0 417.0,524.8 417.0,533.2" fill="#1f5fa8"/>
+<circle cx="329.0" cy="529.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P4</title></circle>
+<circle cx="513.0" cy="529.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P8</title></circle>
+<line x1="375.0" y1="541.0" x2="513.0" y2="541.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="450.0,541.0 440.0,536.8 440.0,545.2" fill="#d97706"/>
+<circle cx="375.0" cy="541.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P5</title></circle>
+<circle cx="513.0" cy="541.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P8</title></circle>
+<line x1="513.0" y1="553.0" x2="513.0" y2="553.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<circle cx="513.0" cy="553.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P8</title></circle>
+<circle cx="513.0" cy="553.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P8</title></circle>
+<text x="10" y="599.0" font-size="12" fill="#1c1c1e">Lindblad</text>
+<line x1="605.0" y1="583.0" x2="559.0" y2="583.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="576.0,583.0 586.0,578.8 586.0,587.2" fill="#1f5fa8"/>
+<circle cx="605.0" cy="583.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P10</title></circle>
+<circle cx="559.0" cy="583.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P9</title></circle>
+<line x1="559.0" y1="595.0" x2="559.0" y2="595.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<circle cx="559.0" cy="595.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P9</title></circle>
+<circle cx="559.0" cy="595.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P9</title></circle>
+<line x1="605.0" y1="607.0" x2="559.0" y2="607.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<polygon points="576.0,607.0 586.0,602.8 586.0,611.2" fill="#2e7d32"/>
+<circle cx="605.0" cy="607.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P10</title></circle>
+<circle cx="559.0" cy="607.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P9</title></circle>
+<text x="10" y="653.0" font-size="12" fill="#1c1c1e">Lawson</text>
+<line x1="559.0" y1="637.0" x2="605.0" y2="637.0" stroke="#1f5fa8" stroke-width="1.6" opacity="0.75"/>
+<polygon points="588.0,637.0 578.0,632.8 578.0,641.2" fill="#1f5fa8"/>
+<circle cx="559.0" cy="637.0" r="4.6" fill="#ffffff" stroke="#1f5fa8" stroke-width="1.8"><title>Historical best — #31 slot ensemble: predicted P9</title></circle>
+<circle cx="605.0" cy="637.0" r="4.6" fill="#1f5fa8"><title>Historical best — #31 slot ensemble: actual P10</title></circle>
+<line x1="467.0" y1="649.0" x2="605.0" y2="649.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="542.0,649.0 532.0,644.8 532.0,653.2" fill="#d97706"/>
+<circle cx="467.0" cy="649.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P7</title></circle>
+<circle cx="605.0" cy="649.0" r="4.6" fill="#d97706"><title>Last-round best — #4 (form_w3): actual P10</title></circle>
+<line x1="559.0" y1="661.0" x2="605.0" y2="661.0" stroke="#2e7d32" stroke-width="1.6" opacity="0.75"/>
+<polygon points="588.0,661.0 578.0,656.8 578.0,665.2" fill="#2e7d32"/>
+<circle cx="559.0" cy="661.0" r="4.6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8"><title>This-round best (hindsight) — #28 (lambdamart_n100): predicted P9</title></circle>
+<circle cx="605.0" cy="661.0" r="4.6" fill="#2e7d32"><title>This-round best (hindsight) — #28 (lambdamart_n100): actual P10</title></circle>
+<text x="10" y="707.0" font-size="12" fill="#1c1c1e">Bearman</text>
+<line x1="605.0" y1="703.0" x2="658.0" y2="703.0" stroke="#d97706" stroke-width="1.6" opacity="0.75"/>
+<polygon points="637.5,703.0 627.5,698.8 627.5,707.2" fill="#d97706"/>
+<circle cx="605.0" cy="703.0" r="4.6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"><title>Last-round best — #4 (form_w3): predicted P10</title></circle>
+<circle cx="658.0" cy="703.0" r="4.6" fill="#d40000"><title>Last-round best — #4 (form_w3): actual outside top 10</title></circle>
+<text x="10" y="760" font-size="10" fill="#5f6368">C0 — #31 slot ensemble: 0.4521 · #4 (form_w3): 0.3953 · #28 (lambdamart_n100): 0.5638.</text>
+<text x="10" y="774" font-size="10" fill="#5f6368">Caliber: final (official labels).</text>
+<text x="10" y="788" font-size="10" fill="#5f6368">Hollow = predicted, solid = actual, arrow points from prediction to result (left = better than predicted), red = outside the top ten.</text>
+</svg>
