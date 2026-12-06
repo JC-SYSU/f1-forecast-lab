@@ -34,28 +34,22 @@ Retrospective #32 scorecard: predictions/qualifying/theoretical_best_r03_r18.jso
 
 ## Race
 
-### Latest: R22 · Qatar Grand Prix (2026-11-29)
+### Latest: R23 · Abu Dhabi Grand Prix (2026-12-06)
 
 Evaluation: final (official labels).
 
 | Model | Predicted top-10 | C0 |
 | --- | --- | ---: |
-| Last-round best — grid-order baseline | Russell · Antonelli · Norris · Piastri · Hadjar · Verstappen · Leclerc · Lindblad · Hamilton · Lawson | 0.5211 |
-| This-round best (hindsight) — optimized (606117e) | Antonelli · Russell · Norris · Hadjar · Verstappen · Piastri · Leclerc · Hamilton · Lawson · Lindblad | 0.6506 |
-| Actual | Antonelli · Russell · Piastri · Verstappen · Norris · Hamilton · Leclerc · Hadjar · Lawson · Bortoleto | — |
-
-Forward archived: 2026-11-29T01:05:10+00:00.
-Rows: the previous round's best model and this round's hindsight best. Every race model's C0 (optimized, grid-order, race_theoretical_best) stays archived in the data mirror.
-
-![R22 race, predicted vs actual](assets/charts/r22-race.svg)
-
-### Next: R23 · Abu Dhabi Grand Prix (2026-12-06)
-
-| Model | Predicted top-10 |
-| --- | --- |
-| Last-round best — optimized (606117e) | Antonelli · Hadjar · Russell · Verstappen · Norris · Piastri · Hamilton · Leclerc · Lawson · Lindblad |
+| Last-round best — optimized (606117e) | Antonelli · Hadjar · Russell · Verstappen · Norris · Piastri · Hamilton · Leclerc · Lawson · Lindblad | 0.4464 |
+| This-round best (hindsight) — race_theoretical_best | Piastri · Norris · Verstappen · Russell · Hadjar · Antonelli · Leclerc · Hamilton · Lindblad · Bortoleto | 0.5057 |
+| Actual | Verstappen · Piastri · Antonelli · Norris · Russell · Hamilton · Leclerc · Hadjar · Gasly · Bearman | — |
 
 Forward archived: 2026-12-05T23:20:03+00:00.
+Rows: the previous round's best model and this round's hindsight best. Every race model's C0 (optimized, grid-order, race_theoretical_best) stays archived in the data mirror.
+
+![R23 race, predicted vs actual](assets/charts/r23-race.svg)
+
+### Next: none
 
 _Auto-updated from the private data mirror. Prospective = archived before the session; retrospective replay = computed after the race._
 <!-- LATEST:END -->
